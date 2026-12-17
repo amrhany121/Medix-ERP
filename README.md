@@ -2,7 +2,7 @@
 
 **Medix ERP** is a desktop pharmacy management and point-of-sale (POS) system built for day-to-day pharmacy operations: fast selling at the counter, FEFO-based inventory, expiry and low-stock alerts, purchasing, shifts, returns, expenses, and profit reporting — with full **Arabic RTL / English** support.
 
-> **Download:** The Windows installer (`Medix ERP Setup 1.0.0.exe`) will be published in this repository's **Releases** section. See [Download & Installation](#download--installation) below.
+> **Download Medix ERP 1.0.0:** [**Medix ERP Setup 1.0.0.exe**](https://github.com/amrhany121/Medix-ERP/releases/download/v1.0.0/Medix.ERP.Setup.1.0.0.exe) — or see the [v1.0.0 release page](https://github.com/amrhany121/Medix-ERP/releases/tag/v1.0.0). See [Download & Installation](#download--installation) below.
 
 ---
 
@@ -85,12 +85,11 @@
 
 ### For pharmacy users (Windows)
 
-1. Go to this repository's **Releases** section: <https://github.com/amrhany121/Medix-ERP/releases>
-2. Download **`Medix ERP Setup 1.0.0.exe`** *(installer release coming soon — the setup file will be uploaded there)*.
-3. Run the installer and follow the setup wizard.
-4. Launch **Medix ERP**, then activate it with your offline license key (`MEDIX-YYYYMMDD-XXXXXXXX`).
+1. Download the installer: [**Medix ERP Setup 1.0.0.exe**](https://github.com/amrhany121/Medix-ERP/releases/download/v1.0.0/Medix.ERP.Setup.1.0.0.exe) (154 MB, from the [Medix ERP 1.0.0 release](https://github.com/amrhany121/Medix-ERP/releases/tag/v1.0.0)).
+2. Run the installer and follow the setup wizard.
+3. Launch **Medix ERP**, then activate it with your offline license key (`MEDIX-YYYYMMDD-XXXXXXXX`).
 
-> **Note:** The installer download is a placeholder for now. This section will link directly to the published release once the setup file is uploaded.
+All releases are published at <https://github.com/amrhany121/Medix-ERP/releases>.
 
 ### For developers
 
